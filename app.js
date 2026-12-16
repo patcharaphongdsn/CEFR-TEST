@@ -29,7 +29,7 @@ function nav(which){document.querySelectorAll('.nav').forEach(n=>n.classList.tog
 function scrollTop(){window.scrollTo({top:0,behavior:'instant'})}
 // Google Sheets integration: paste the deployed Apps Script /exec URL here.
 // Do not put the teacher's class code in this public source file.
-const SHEET_WEB_APP = '';
+const SHEET_WEB_APP = 'https://script.google.com/macros/s/AKfycbwji5OQfyVGgc0xb8oVZ5CpZfuOy4ZtrUBXrOQdkyZ7tVMBX9fjINvx8Wtaav6oma05Bw/exec';
 let pendingClassCode = '';
 const syncInFlight = new Set();
 function sheetsEnabled(){return /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(SHEET_WEB_APP)}
